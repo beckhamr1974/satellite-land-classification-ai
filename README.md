@@ -1,8 +1,8 @@
 # Satellite Land Classification | Robert Beckham, MBA
 
-**Applied AI Engineering ┬╖ Computer Vision ┬╖ Business Intelligence**
+**Applied AI Engineering · Computer Vision · Business Intelligence**
 
-A working interactive AI portfolio demonstration based on the IBM AI Engineering capstone coursework, connecting deep learning inference with business-oriented reporting and performance analytics. The application uses a saved course CNNΓÇôVision Transformer checkpoint to distinguish agricultural from non-agricultural satellite imagery.
+A working interactive AI portfolio demonstration based on the IBM AI Engineering capstone coursework, connecting deep learning inference with business-oriented reporting and performance analytics. The application uses a saved course CNN–Vision Transformer checkpoint to distinguish agricultural from non-agricultural satellite imagery.
 
 ## Executive overview
 
@@ -72,12 +72,12 @@ At this input resolution, the CNN produces one spatial feature token plus the cl
 
 ```text
 satellite-land-classification-ai/
-Γö£ΓöÇΓöÇ app.py             # Interactive Streamlit application
-Γö£ΓöÇΓöÇ model.py           # Model architecture and inference
-Γö£ΓöÇΓöÇ evaluate.py        # Batch evaluation
-Γö£ΓöÇΓöÇ requirements.txt   # Python dependencies
-Γö£ΓöÇΓöÇ README.md          # Project documentation
-ΓööΓöÇΓöÇ .gitignore         # Local files and restricted assets excluded
+├── app.py             # Interactive Streamlit application
+├── model.py           # Model architecture and inference
+├── evaluate.py        # Batch evaluation
+├── requirements.txt   # Python dependencies
+├── README.md          # Project documentation
+└── .gitignore         # Local files and restricted assets excluded
 ```
 
 ## Local setup (Windows / Python 3.12)
@@ -100,7 +100,7 @@ For command-line evaluation, place your existing authorized sample ZIP in the pr
 
 ## About the developer
 
-**Robert Beckham, MBA** ΓÇö Analytics and operations leader with more than 20 years of experience in telecommunications and analytics, including sales operations, marketing performance, business intelligence, executive reporting and data-driven decision-making. Holds an MBA in Supply Chain Management and a BS in Computer Science.
+**Robert Beckham, MBA** — Analytics and operations leader with more than 20 years of experience in telecommunications and analytics, including sales operations, marketing performance, business intelligence, executive reporting and data-driven decision-making. Holds an MBA in Supply Chain Management and a BS in Computer Science.
 
 This portfolio demonstrates the integration of applied AI engineering with business analytics, performance measurement and executive communication.
 
@@ -128,7 +128,7 @@ intelligence with actionable insights.
 
 ### AI demonstration
 Interactive satellite image classification using a
-hybrid CNNΓÇôVision Transformer model.
+hybrid CNN–Vision Transformer model.
 
 ![AI demonstration](screenshots/ai-demonstration.png)
 
